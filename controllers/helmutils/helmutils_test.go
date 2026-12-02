@@ -31,8 +31,8 @@ var _ = Describe("Helmutils", func() {
 			chart, err := helmutils.GetEmbeddedChart(testDefaultHelmChartKey)
 			Expect(err).NotTo(HaveOccurred())
 			Expect(chart).NotTo(BeNil())
-			// Our test Charts in "stable-0.17" should be volsync v0.17.x
-			Expect(chart.AppVersion()).To(ContainSubstring("0.17."))
+			// Our test Charts in "stable-0.18" should be volsync v0.18.x
+			Expect(chart.AppVersion()).To(ContainSubstring("0.18."))
 
 			// Test our other test embedded chart
 			oldChart, err := helmutils.GetEmbeddedChart(testOtherHelmChartKey)

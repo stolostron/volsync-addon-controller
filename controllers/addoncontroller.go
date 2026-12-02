@@ -60,7 +60,7 @@ const (
 	operatorName = "volsync-product"
 
 	// Defaults for ACM-5.0 helm-based deploy
-	DefaultHelmChartKey         = "stable-0.17" // aligning ACM-5.0 with stable-0.17
+	DefaultHelmChartKey         = "stable-0.18" // aligning ACM-5.0 with stable-0.18
 	DefaultHelmChartName        = "volsync"
 	DefaultHelmInstallNamespace = "volsync-system"
 

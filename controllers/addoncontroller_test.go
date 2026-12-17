@@ -1262,6 +1262,9 @@ var _ = Describe("Addon Status Update Tests", func() {
 
 							statusCondition = meta.FindStatusCondition(mcAddon.Status.Conditions,
 								addonv1alpha1.ManagedClusterAddOnConditionAvailable)
+							if statusCondition == nil {
+								return false
+							}
 							return statusCondition.Reason == "ProbeUnavailable"
 						}, timeout, interval).Should(BeTrue())
 
@@ -1314,6 +1317,9 @@ var _ = Describe("Addon Status Update Tests", func() {
 
 							statusCondition = meta.FindStatusCondition(mcAddon.Status.Conditions,
 								addonv1alpha1.ManagedClusterAddOnConditionAvailable)
+							if statusCondition == nil {
+								return false
+							}
 							return statusCondition.Reason == "ProbeAvailable"
 						}, timeout, interval).Should(BeTrue())
 
